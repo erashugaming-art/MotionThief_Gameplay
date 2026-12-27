@@ -1,0 +1,17 @@
+MOTION THIEF  /  LOST CONTROL
+
+Windows 64 bit • Unreal Engine 5.8 • DirectX 12
+MotionThief_UE58.zip arşivini yerel bir klasöre çıkarın. MotionThief klasöründeki MotionThief.uproject dosyasını UE 5.8 ile açın. L_MT_CityEscape haritası açıldığında Play düğmesine basın. İlk açılışta gölgelendiricilerin hazırlanmasını bekleyin. Editör sürümü farklıysa C++ modülünü yeniden derlemek için Visual Studio 2022 ve Game development with C++ gerekebilir.
+
+Mira, şehrin mekanizmalarını çalıştırmak için kendi hareketlerini onlara aktarır. Bir platforma zıplama gücünü verdiğinde Mira bu gücü geri alana kadar zıplayamaz. Beş parkuru geç, hareketlerini geri kazan ve reaktörü çalıştır.
+
+WASD ile hareket et, fareyle bak. Shift ile koş, Space ile zıpla veya ikinci kez zıpla. Q ile atıl, sol Ctrl ile kay. Kenara W ile yaklaş, Space ile çık veya S ile bırak.
+
+1 Koşu · 2 Zıplama · 3 Durma · 4 Atılma · 5 Dönüş · 6 Tırmanma
+
+Hedefe bakıp sol tıkla seçili hareketi aktar. Sağ tıkla geri al. E hedefin ilk hareketini geri çağırır. Zincir için mevcut sahibine bakıp F tuşuna bas ve yeni hedefe sol tıkla. R ile iptal et. G enerji ipini bağlar veya bırakır.
+
+Tab envanteri açar. T kontrol noktasına döner. P duraklatır. Esc sinematiği atlar veya menüyü açar. Enter düşüşten sonra dönüşü hızlandırır.
+
+
+Geliştirme sürecinde kod, tasarım, içerik ve test için yapay zekâ desteği kullanıldı. Video, oyun motorunda otomatik girdilerle ve bazı doğrudan yetenek aktarımlarıyla oluşturulmuş bir oynanış gösterimidir. Ses efektleri ve Ela'nın replikleri oyun olaylarına göre sonradan eşleştirildi.
